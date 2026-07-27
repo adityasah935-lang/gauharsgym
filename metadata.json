@@ -1,0 +1,6 @@
+{
+  "name": "Gauhars Gym & Fitness Centre",
+  "description": "Premium athletic gym and fitness centre in Ghatkopar East, Mumbai. Train Hard. Become Stronger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
